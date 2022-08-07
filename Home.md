@@ -6,4 +6,4 @@
 
 **August 6th:** I've implemented the classes "Lesson" and "Course", which are building blocks of the program.
 
-**August 7th:** Implemented a class which is basically the core of the program. However I'm still not sure of how I will implement the GUI, thus the class is named as "Tester" even though it does almost all the work needed.
+**August 7th:** Implemented the class "Schedule" which is basically the core of the program. Made some design clarifications to the GUI on paper. Found some bugs on classes "Testing" and "Class", which I won't be fixing today. 
